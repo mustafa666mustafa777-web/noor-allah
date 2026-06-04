@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="google-site-verification" content="pnVYD_75QcDu9gLAnASRZzLLfLVazCo6or32QcolxZ8" />
+    <!-- ========================================== -->
+    <!--  تحسين محركات البحث (SEO) لظهور الموقع في جوجل  -->
+    <!-- ========================================== -->
+    <title>معرض نور الله للسيراميك والبورسلين - بابل الحلة</title>
+    <meta name="description"
+        content="معرض نور الله للسيراميك والبورسلين في العراق، بابل، الحلة. نوفر أفضل أنواع البورسلين والسيراميك الهندي، الإيراني، والصيني، بالإضافة إلى الهزارة والبايات ومواد البناء.">
+    <meta name="keywords"
+        content="معرض نور الله, سيراميك الحلة, بورسلين بابل, سيراميك هندي, سيراميك ايراني, سيراميك صيني, هزارة, بايات, كلو, رويال, رفوف حمامات, ترايش, بابل, الحلة, شارع الجبل">
+    <meta name="author" content="معرض نور الله للسيراميك">
+    <link href="nn copy.jpg" type="image/x-icon" rel="icon">
+    <!-- وسوم مشاركة الموقع على وسائل التواصل الاجتماعي (Open Graph) -->
+    <meta property="og:title" content="معرض نور الله للسيراميك والبورسلين">
+    <meta property="og:description" content="نوفر لكم كافة أنواع السيراميك والبورسلين الفاخر في بابل الحلة شارع الجبل.">
+    <meta property="og:type" content="website">
+
+    <!-- استدعاء Tailwind CSS للتصميم العصري والسريع -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- استدعاء مكتبة Font Awesome للأيقونات الجميلة -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- استدعاء خطوط جوجل العربية (خط مراعي وخط تاغوت) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+
+    <!-- إعدادات تخصيص الألوان والخطوط باستخدام Tailwind -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            gold: '#D4AF37',      /* اللون الذهبي الفاخر لللمسات الإبداعية */
+                            dark: '#1E1E1E',      /* اللون الداكن للخلفيات الراقية */
+                            gray: '#2D2D2D',      /* رمادي متناسق */
+                            lightgold: '#F3E5AB', /* ذهبي فاتح للخلفيات */
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Almarai', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* تأثيرات إضافية مخصصة للحركات والجمالية */
+        .glassmorphism {
+            background: rgba(30, 30, 30, 0.75);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .product-card:hover .product-overlay {
+            opacity: 1;
+        }
+    </style>
+</head>
+
+<body class="bg-black text-gray-100 font-sans leading-relaxed">
+
+    <!-- ========================================== -->
+    <!--            شريط التنقل (Navbar)             -->
+    <!-- ========================================== -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glassmorphism border-b border-brand-gold/20 shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <!-- شعار المعرض (أيقونة سيراميك رخامي أو لوجو) -->
+                    <div class="text-brand-gold text-3xl">
+                        <i class="fa-solid fa-gem animate-pulse"></i>
+                    </div>
+                    <div>
+                        <!-- اسم المحل الرئيسي (يظهر بالخط العريض الفاخر) -->
+                        <span
+                            class="text-xl md:text-2xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-white via-brand-gold to-white">
+                            معرض نور الله
+                        </span>
+                        <p class="text-[10px] text-gray-400 tracking-widest uppercase">للسيراميك والبورسلين</p>
+                    </div>
+                </div>
+
+                <!-- أزرار القائمة للشاشات الكبيرة -->
+                <div class="hidden md:flex items-center gap-8 font-bold">
+                    <a href="#home" class="hover:text-brand-gold transition-colors duration-300">الرئيسية</a>
+                    <a href="#about" class="hover:text-brand-gold transition-colors duration-300">من نحن</a>
+                    <a href="#products" class="hover:text-brand-gold transition-colors duration-300">بضائعنا</a>
+                    <a href="#contact" class="hover:text-brand-gold transition-colors duration-300">اتصل بنا</a>
+                </div>
+
+                <!-- زر اتصال سريع -->
+                <div class="flex items-center gap-2">
+                    <a href="tel:07801131085"
+                        class="bg-gradient-to-l from-brand-gold to-yellow-500 hover:from-yellow-500 hover:to-brand-gold text-black font-bold px-4 py-2 rounded-full transition-all duration-300 text-sm flex items-center gap-2 shadow-md hover:shadow-brand-gold/20">
+                        <i class="fa-solid fa-phone"></i>
+                        <span class="hidden sm:inline">اتصل الآن</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ========================================== -->
+    <!--          القسم الرئيسي (Hero Section)       -->
+    <!-- ========================================== -->
+    <section id="home" class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+        <!-- صورة خلفية فخمة جداً تعبر عن الرخام والسيراميك الحديث -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1920&q=80"
+                alt="سيراميك وبورسلين فاخر" class="w-full h-full object-cover opacity-30">
+            <!-- طبقة تظليل سوداء ناعمة لتوضيح الكلام -->
+            <div class="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent"></div>
+        </div>
+
+        <div class="relative z-10 max-w-5xl mx-auto px-4 text-center mt-10">
+            <!-- شعار متحرك بسيط -->
+            <span
+                class="inline-block bg-brand-gold/10 text-brand-gold border border-brand-gold/30 rounded-full px-4 py-1.5 text-xs md:text-sm font-semibold mb-6 tracking-wide">
+                ⭐ جودة، فخامة، وأسعار تنافسية تناسب الجميع ⭐
+            </span>
+
+            <!-- وسم h1 الرئيسي لرفع السيو وتصدر نتائج بحث جوجل -->
+            <h1 class="text-4xl md:text-7xl font-black text-white mb-6 leading-tight">
+                معرض <span
+                    class="text-transparent bg-clip-text bg-gradient-to-r from-yellow-200 via-brand-gold to-yellow-500">نور
+                    الله</span> للسيراميك
+            </h1>
+
+            <p class="text-lg md:text-2xl text-gray-300 max-w-3xl mx-auto mb-10 font-light">
+                وجهتكم الأولى في بابل لتجهيز منازلكم بأجود وأرقى ديكورات السيراميك والبورسلين الهندي، الإيراني، والصيني
+                بلمسات عصرية مذهلة.
+            </p>
+
+            <!-- أزرار المتابعة السريعة -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#products"
+                    class="w-full sm:w-auto bg-gradient-to-l from-brand-gold to-yellow-500 hover:scale-105 text-black font-bold px-8 py-4 rounded-xl shadow-lg shadow-brand-gold/20 transition-all duration-300 text-lg flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-images"></i>
+                    تصفح البضائع المتوفرة
+                </a>
+                <a href="https://wa.me/+9647801131085" target="_blank"
+                    class="w-full sm:w-auto bg-green-600 hover:bg-green-700 hover:scale-105 text-white font-bold px-8 py-4 rounded-xl shadow-lg shadow-green-600/20 transition-all duration-300 text-lg flex items-center justify-center gap-2">
+                    Ahmed Alnaham <i class="fa-brands fa-whatsapp"></i>
+                    راسلنا عبر واتساب
+                </a>
+            </div>
+        </div>
+
+        <!-- سهم للنزول للأسفل بشكل متحرك -->
+        <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-10 animate-bounce">
+            <a href="#about" class="text-brand-gold text-2xl hover:text-white transition-colors">
+                <i class="fa-solid fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!--             قسم من نحن والشرح               -->
+    <!-- ========================================== -->
+    <section id="about" class="py-24 bg-gradient-to-b from-black to-brand-dark relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+                <!-- الكلام والوصف الجذاب للمحل -->
+                <div class="lg:col-span-7">
+                    <span class="text-brand-gold font-bold tracking-widest text-sm uppercase block mb-2"> من
+                        نحن</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6">فخامة الإعمار تبدأ من اختيار
+                        السيراميك الأنسب</h2>
+
+                    <!-- النص الجذاب المكتوب بأسلوب تسويقي رائع يحتوي على معلوماتك بدقة -->
+                    <div class="space-y-4 text-gray-300 text-lg">
+                        <p class="leading-relaxed">
+                            مرحباً بكم في <strong class="text-brand-gold">معرض نور الله للسيراميك والبورسلين</strong> في
+                            العراق، بابل، الحلة شارع الجبل قرب مركز الدفاع المدني. نحن نفخر بتقديم تشكيلات استثنائية
+                            وفريدة من نوعها تلبي أرقى معايير الجمال والصلابة لبناء بيوتكم ومشاريعكم.
+                        </p>
+                        <p class="leading-relaxed">
+                            يتوفر لدينا كافة انواع البورسلين والسيراميك الممتاز من أهم المناشئ العالمية: <span
+                                class="text-white font-semibold">الهندي، الإيراني، والصيني</span> لضمان مقاومة عالية
+                            ولمعان يدوم طويلاً.
+                        </p>
+                        <p
+                            class="leading-relaxed border-r-4 border-brand-gold pr-4 my-4 bg-brand-gold/5 py-2 rounded-l-md">
+                            كما نتميز بتوفير متطلبات التشطيب المتكاملة والدقيقة مثل: <span
+                                class="text-brand-gold font-semibold"> الهزارة والبايات، مواد البناء الممتازة (كلو
+                                رويال)، رفوف حمامات راقية، وترايش فائقة الجودة</span>.
+                        </p>
+                        <p class="text-brand-gold font-bold">
+                            نسعى دائماً لخدمتكم وتقديم الأفضل لكم دائماً، شكراً لثقتكم بنا!
+                        </p>
+                    </div>
+
+                    <!-- معلومات التواصل السريعة المعروضة بشكل أيقونات أنيقة -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-8">
+                        <div class="flex items-center gap-3 bg-gray-900/50 p-4 rounded-xl border border-gray-800">
+                            <span class="text-brand-gold text-2xl"><i class="fa-solid fa-location-dot"></i></span>
+                            <div>
+                                <h4 class="text-xs text-gray-400">العنوان والموقع</h4>
+                                <p class="text-sm font-semibold text-white">العراق، بابل، الحلة، شارع الجبل</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3 bg-gray-900/50 p-4 rounded-xl border border-gray-800">
+                            <span class="text-brand-gold text-2xl"><i class="fa-solid fa-phone-volume"></i></span>
+                            <div>
+                                <h4 class="text-xs text-gray-400">للتواصل والاستفسار</h4>
+                                <a href="tel:07801131085"
+                                    class="text-sm font-bold text-white hover:text-brand-gold transition-colors">07801131085</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- صورة تعبيرية للمحل مع إطار ذهبي رائع -->
+                <div class="lg:col-span-5 relative">
+                    <div
+                        class="absolute -inset-1.5 bg-gradient-to-r from-brand-gold to-yellow-600 rounded-2xl blur opacity-30">
+                    </div>
+                    <div class="relative bg-brand-dark p-2 rounded-2xl border border-brand-gold/20">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="سيراميك وبورسلين فخم" class="rounded-xl w-full h-[350px] object-cover">
+                        <div
+                            class="absolute bottom-6 right-6 left-6 bg-black/80 backdrop-blur-md p-4 rounded-xl border border-brand-gold/30 text-center">
+                            <p class="text-brand-gold font-bold text-sm">🚚 خدمة توصيل متوفرة لجميع محافظات العراق
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!--       قسم البضائع والصور (Product Gallery)    -->
+    <!-- ========================================== -->
+    <section id="products" class="py-24 bg-brand-dark relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="text-center max-w-3xl mx-auto mb-12">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase block mb-2"> بضائع
+                    المعرض</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-4">اكتشف روعة بضاعتنا</h2>
+                <p class="text-gray-400">يمكنك تصفح البضائع من خلال مشاهدة صور ونماذج
+                    البورسلين والسيراميك ومواد البناء المتوفرة لدينا.</p>
+            </div>
+
+
+
+            <!-- شبكة المنتجات (الصور) -->
+            <!-- ⚠️ شرح التعديل: لقد وضعت لك هنا 8 نماذج مذهلة بصور عالية الدقة كأمثلة حقيقية لتبدو ممتازة أمام الزبائن.
+                 لتغيير أي صورة لصور بضائعك الخاصة:
+                 1. ابحث عن وسم <img> بداخل الكود أدناه.
+                 2. استبدل الرابط في خاصية src="رابط الصورة هنا" بمسار صورتك المحلية، مثلاً: src="images/porcelain1.jpg"
+                 3. غير اسم ووصف الصورة بما يناسب بضاعتك. -->
+            <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+
+                <!-- مصطفى صورة رقم 1 -->
+                <div
+                    class="product-item porcelain product-card relative overflow-hidden rounded-xl bg-gray-950 border border-gray-900 hover:border-brand-gold/50 transition-all duration-300 group shadow-lg">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="بورسلين هندي"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-brand-gold font-bold uppercase tracking-wider">بورسلين هندي</span>
+                        <h3 class="text-lg font-bold text-white mt-1">بورسلين هندي أبيض رخامي</h3>
+                        <p class="text-sm text-gray-400 mt-2">قص ليزر، لمعان فائق، مناسب جداً للصالات والمجالس الفخمة.
+                        </p>
+                    </div>
+                </div>
+
+
+                <!-- مصطفى صورة رقم 2 -->
+                <div
+                    class="product-item ceramic product-card relative overflow-hidden rounded-xl bg-gray-950 border border-gray-900 hover:border-brand-gold/50 transition-all duration-300 group shadow-lg">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="سيراميك حمامات إيراني"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-brand-gold font-bold uppercase tracking-wider">سيراميك إيراني</span>
+                        <h3 class="text-lg font-bold text-white mt-1">سيراميك جدران مودرن</h3>
+                        <p class="text-sm text-gray-400 mt-2">نقشات متميزة للمطابخ والحمامات، ألوان متناسقة ومقاومة
+                            للرطوبة.</p>
+                    </div>
+                </div>
+
+
+                <!-- مصطفى صورة رقم 3 -->
+                <div
+                    class="product-item porcelain product-card relative overflow-hidden rounded-xl bg-gray-950 border border-gray-900 hover:border-brand-gold/50 transition-all duration-300 group shadow-lg">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="بورسلين صيني فاخر"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-brand-gold font-bold uppercase tracking-wider">بورسلين صيني</span>
+                        <h3 class="text-lg font-bold text-white mt-1">بورسلين صيني فل بودي رمادي</h3>
+                        <p class="text-sm text-gray-400 mt-2">تصميم رخامي غامق غاية في الأناقة، مظهر حريري مطفأ ومقاوم
+                            للخدش.</p>
+                    </div>
+                </div>
+
+
+                <!-- مصطفى صورة رقم 4 -->
+                <div
+                    class="product-item stairs product-card relative overflow-hidden rounded-xl bg-gray-950 border border-gray-900 hover:border-brand-gold/50 transition-all duration-300 group shadow-lg">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="بايات سلالم رخامية فخمة"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-brand-gold font-bold uppercase tracking-wider">بايات وهزارة</span>
+                        <h3 class="text-lg font-bold text-white mt-1">بايات أدراج قص ليزر</h3>
+                        <p class="text-sm text-gray-400 mt-2">بايات وهزارات مجهزة للسلالم الداخلية والخارجية بنقشات
+                            وحواف مصقولة.</p>
+                    </div>
+                </div>
+
+
+                <!-- مصطفى صورة رقم 5 -->
+                <div
+                    class="product-item materials product-card relative overflow-hidden rounded-xl bg-gray-950 border border-gray-900 hover:border-brand-gold/50 transition-all duration-300 group shadow-lg">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="مواد بناء لاصق رويال وكلو"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-brand-gold font-bold uppercase tracking-wider">مواد بناء</span>
+                        <h3 class="text-lg font-bold text-white mt-1">مواد كلو ورويال للتركيب</h3>
+                        <p class="text-sm text-gray-400 mt-2">مواد لاصقة قوية جداً مخصصة لتركيب السيراميك والبورسلين
+                            بدون تساقط.</p>
+                    </div>
+                </div>
+
+
+                <!-- مصطفى صورة رقم 6 -->
+                <div
+                    class="product-item materials product-card relative overflow-hidden rounded-xl bg-gray-950 border border-gray-900 hover:border-brand-gold/50 transition-all duration-300 group shadow-lg">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="رفوف حمامات وترايش"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-brand-gold font-bold uppercase tracking-wider">إكسسوارات
+                            وحمامات</span>
+                        <h3 class="text-lg font-bold text-white mt-1">رفوف حمامات وترايش ستيل</h3>
+                        <p class="text-sm text-gray-400 mt-2">أرفف حمامات مقاومة للصدأ مع ترايش ألمنيوم أنيقة لإنهاء
+                            زوايا السيراميك.</p>
+                    </div>
+                </div>
+
+
+                <!-- مصطفى صورة رقم 7 -->
+                <div
+                    class="product-item porcelain product-card relative overflow-hidden rounded-xl bg-gray-950 border border-gray-900 hover:border-brand-gold/50 transition-all duration-300 group shadow-lg">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="بورسلين إيراني نخب أول"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-brand-gold font-bold uppercase tracking-wider">بورسلين إيراني</span>
+                        <h3 class="text-lg font-bold text-white mt-1">بورسلين إيراني سوبر غلوس</h3>
+                        <p class="text-sm text-gray-400 mt-2">جودة ممتازة وسعر مثالي، نخب أول يناسب الأرضيات والجدران
+                            الكبيرة.</p>
+                    </div>
+                </div>
+
+
+                <!-- مصطفى صورة رقم 8 -->
+                <div
+                    class="product-item ceramic product-card relative overflow-hidden rounded-xl bg-gray-950 border border-gray-900 hover:border-brand-gold/50 transition-all duration-300 group shadow-lg">
+                    <div class="relative h-64 overflow-hidden">
+                        <img src="https://lh3.googleusercontent.com/d/1NHkAMIrf4C_Gx71VnjY2iy8jqgNob1kG"
+                            alt="سيراميك أرضيات فاخر"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        <div
+                            class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center gap-3">
+
+                        </div>
+                    </div>
+                    <div class="p-5">
+                        <span class="text-xs text-brand-gold font-bold uppercase tracking-wider">سيراميك أرضيات</span>
+                        <h3 class="text-lg font-bold text-white mt-1">سيراميك مطفي للأرضيات</h3>
+                        <p class="text-sm text-gray-400 mt-2">أنيق ومقاوم للانزلاق، رائع جداً للمطابخ وممرات الفناء
+                            والمداخل الخارجية.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!--          قسم الاتصال والموقع الجغرافي         -->
+    <!-- ========================================== -->
+    <section id="contact" class="py-24 bg-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <span class="text-brand-gold font-bold tracking-widest text-sm uppercase block mb-2"> يسعدنا
+                    تواصلكم</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-4">تفضلوا بزيارتنا أو اتصلوا بنا</h2>
+                <p class="text-gray-400">أبواب معرضنا مفتوحة لخدمتكم، تواصل معنا فوراً للاستفسار عن الأسعار والتوصيل.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+
+                <!-- تفاصيل التواصل والاتصال -->
+                <div class="lg:col-span-5 space-y-8">
+                    <h3 class="text-2xl font-bold text-white">معلومات الاتصال</h3>
+
+                    <div class="space-y-6">
+                        <!-- العنوان -->
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-gold/10 text-brand-gold p-4 rounded-xl border border-brand-gold/20">
+                                <i class="fa-solid fa-map-location-dot text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white mb-1">الموقع
+                                    الفعلي للمحل</h4>
+                                <p class="text-gray-400">العراق، بابل، الحلة، شارع الجبل، قرب مركز الدفاع المدني.</p>
+                            </div>
+                        </div>
+
+                        <!-- رقم الهاتف والواتساب -->
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-gold/10 text-brand-gold p-4 rounded-xl border border-brand-gold/20">
+                                <i class="fa-solid fa-headset text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white mb-1">أرقام التواصل السريع</h4>
+                                <p class="text-gray-400">رقم الهاتف الأساسي:</p>
+                                <a href="tel:07801131085"
+                                    class="text-xl font-black text-brand-gold hover:underline">07801131085</a>
+                            </div>
+                        </div>
+
+                        <!-- ساعات العمل -->
+                        <div class="flex items-start gap-4">
+                            <div class="bg-brand-gold/10 text-brand-gold p-4 rounded-xl border border-brand-gold/20">
+                                <i class="fa-solid fa-clock text-2xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-lg font-bold text-white mb-1">أوقات وساعات العمل</h4>
+                                <p class="text-gray-400">نستقبلكم يومياً طوال أيام الأسبوع لتوفير بضائعكم المفضلة.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- أزرار الاتصال التفاعلية الكبيرة -->
+                    <div class="pt-4 space-y-3">
+                        <a href="tel:07801131085"
+                            class="w-full flex items-center justify-center gap-3 bg-gradient-to-l from-brand-gold to-yellow-500 hover:scale-102 text-black font-black py-4 rounded-xl text-center shadow-md transition-all duration-300">
+                            <i class="fa-solid fa-phone text-xl"></i>
+                            اتصل الان هاتفيا </a>
+                        <a href="https://wa.me/+9647801131085" target="_blank"
+                            class="w-full flex items-center justify-center gap-3 bg-green-600 hover:bg-green-700 hover:scale-102 text-white font-black py-4 rounded-xl text-center shadow-md transition-all duration-300">
+                            <i class="fa-brands fa-whatsapp text-xl"></i>
+                            راسلنا الان على الواتساب </a>
+                    </div>
+                </div>
+
+                <!-- خريطة تفاعلية أو توضيحية للموقع -->
+                <div class="lg:col-span-7">
+                    <div
+                        class="relative w-full h-full min-h-[350px] rounded-2xl overflow-hidden border border-brand-gold/20 bg-gray-950">
+                        <!-- ⚠️ شرح تعديل الخريطة:
+                             لقد وضعت لك خريطة افتراضية رائعة وجذابة.
+                             إذا أردت وضع خريطتك الحقيقية الدقيقة من خرائط جوجل (Google Maps):
+                             1. اذهب لخرائط جوجل وابحث عن موقع محلك.
+                             2. اضغط على "مشاركة" ثم "تضمين خريطة" وانسخ الكود (iframe src).
+                             3. استبدل وسم الـ <iframe> أدناه برابط خريطتك الخاصة. -->
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3365.7552027621546!2d44.435909025292496!3d32.47923881586185!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1558e37b6f1efd4f%3A0x409ecea11b0e9f2d!2z2YXYudix2LYg2YbZiNixINin2YTZhNmHINmE2YTYs9mK2LHYp9mF2YrZgw!5e0!3m2!1sar!2siq!4v1780348444389!5m2!1sar!2siq"
+                            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!--               تذييل الموقع (Footer)        -->
+    <!-- ========================================== -->
+    <footer class="bg-brand-dark border-t border-brand-gold/20 py-12 text-center text-gray-400">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-col items-center gap-4 mb-6">
+                <span class="text-2xl font-black text-white">معرض نور الله للسيراميك والبورسلين</span>
+                <p class="text-sm max-w-xl text-gray-500">
+                    أفضل أنواع السيراميك والبورسلين الهندي والإيراني والصيني، بالإضافة للبايات والهزارات وكافة مستلزمات
+                    البناء الفاخرة.
+                </p>
+            </div>
+
+            <hr class="border-gray-800 my-6 max-w-md mx-auto">
+
+            <p class="text-xs">
+                &copy; <span id="current-year">2026</span> معرض نور الله للسيراميك. جميع الحقوق محفوظة.
+            </p>
+        </div>
+    </footer>
+
+
+    <!-- ========================================== -->
+    <!--   نافذة تكبير الصور المنبثقة (Lightbox Modal)  -->
+    <!-- ========================================== -->
+    <div id="lightbox"
+        class="fixed inset-0 z-50 bg-black/95 flex flex-col items-center justify-center opacity-0 pointer-events-none transition-all duration-300">
+        <button onclick="closeLightbox()"
+            class="absolute top-6 left-6 text-white text-4xl hover:text-brand-gold transition-colors p-2">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <div class="max-w-4xl max-h-[80vh] px-4 flex flex-col items-center">
+            <img id="lightbox-img" src="" alt=""
+                class="max-w-full max-h-[70vh] rounded-lg border-2 border-brand-gold/30 object-contain shadow-2xl">
+            <p id="lightbox-caption" class="text-brand-gold font-bold text-lg mt-4 text-center"></p>
+        </div>
+    </div>
+
+
+    <!-- ========================================== -->
+    <!--              كود الـ JavaScript            -->
+    <!-- ========================================== -->
+    <script>
+        // تحديث السنة في ذيل الصفحة تلقائياً
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        // 1. ميزة تصفية المنتجات بذكاء وسلاسة (Filter Products)
+        function filterProducts(category) {
+            // جلب كافة كروت المنتجات
+            const items = document.querySelectorAll('.product-item');
+
+            // جلب كافة الأزرار لإزالة التفعيل وتفعيله مجدداً على الزر المضغوط
+            const buttons = document.querySelectorAll('.filter-btn');
+            buttons.forEach(btn => {
+                btn.classList.remove('bg-brand-gold', 'text-black', 'active');
+                btn.classList.add('bg-gray-900', 'text-gray-300');
+            });
+
+            // تفعيل الزر المختار حالياً
+            const activeBtn = document.getElementById(btn - ${ category });
+            if (activeBtn) {
+                activeBtn.classList.remove('bg-gray-900', 'text-gray-300');
+                activeBtn.classList.add('bg-brand-gold', 'text-black', 'active');
+            }
+
+
+
+
+
+            // إخفاء وإظهار الكروت حسب التصنيف
+            items.forEach(item => {
+                if (category === 'all') {
+                    item.style.display = 'block';
+                    // إضافة تأثير ظهور ناعم جداً
+                    setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 50);
+                      if (item.classList.contains(category)) {
+                        item.style.display = 'block';
+                        setTimeout(() => { item.style.opacity = '1'; item.style.transform = 'scale(1)'; }, 50);
+                    } else {
+                    item.style.opacity = '0';
+                    item.style.transform = 'scale(0.95)';
+                    setTimeout(() => { item.style.display = 'none'; }, 200);
+                }
+            });
+        }
+
+        // 2. ميزة فتح صور البضائع بحجم كبير وتفاعلي (Lightbox)
+        function openLightbox(imageSrc, captionText) {
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            const lightboxCaption = document.getElementById('lightbox-caption');
+
+            lightboxImg.src = imageSrc;
+            lightboxCaption.textContent = captionText;
+
+            // تفعيل الظهور وحذف قفل الأحداث
+            lightbox.classList.remove('pointer-events-none', 'opacity-0');
+            lightbox.classList.add('opacity-100');
+        }
+
+        function closeLightbox() {
+            const lightbox = document.getElementById('lightbox');
+            lightbox.classList.remove('opacity-100');
+            lightbox.classList.add('opacity-0', 'pointer-events-none');
+        }
+
+        // غلق النافذة عند الضغط على زر Esc في الكيبورد لتسهيل الاستخدام
+        document.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') {
+                closeLightbox();
+            }
+        });
+    </script>
+</body>
+
+</html>
